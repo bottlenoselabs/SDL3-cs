@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** Work on SDL for C# now happens in [bottlenoselabs/sdk](https://github.com/bottlenoselabs/sdk), next to the MSBuild SDK for games, so that every game gets SDL with no setup. Please open issues and pull requests there.
+
 # SDL3-cs
 
 Manually updated idiomatic C# wrapper with automatic updated C# native bindings for SDL and extensions using the `main` branches for v3.
