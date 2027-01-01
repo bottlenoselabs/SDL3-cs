@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **This repository is archived.** Work on SDL for C# now happens in [bottlenoselabs/sdk](https://github.com/bottlenoselabs/sdk), next to the MSBuild SDK for games, so that every game gets SDL with no setup. Please open issues and pull requests there.
+> **This repository is archived.**
 
 # SDL3-cs
 
